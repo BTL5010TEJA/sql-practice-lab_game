@@ -1,0 +1,15 @@
+{
+  "name": "sql-practice-lab",
+  "version": "1.0.0",
+  "description": "Interactive SQL practice in the browser: 21 lessons from beginner to advanced with visual explanations.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/check-lessons.mjs",
+    "start": "npx --yes serve ."
+  },
+  "devDependencies": {
+    "sql.js": "1.10.3"
+  },
+  "license": "MIT"
+}

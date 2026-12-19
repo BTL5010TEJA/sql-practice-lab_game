@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL practice lab</title>
+<meta name="description" content="Free interactive SQL practice: 21 lessons from beginner to advanced with auto-checked exercises and visual diagrams of what every query does. Runs entirely in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header><div class="hd">
+  <div><h1>SQL practice lab</h1><p>Real SQL runs right here in your browser. Read a short lesson, type the command, press Run, and watch what it does to the tables.</p></div>
+  <div class="prog"><b id="pnum">0 / 0</b><span>exercises done</span></div>
+</div>
+<div class="tools">
+  <span id="saved" class="saved">Progress saves automatically in this browser.</span>
+  <button class="sm" id="exp" title="Download a file with your ticks, your SQL and your tables">Save progress file</button>
+  <label class="sm file">Load progress file<input type="file" id="imp" accept=".json,application/json"></label>
+  <button class="sm" id="dlb" title="Download your current tables as a SQLite database file">Download database</button>
+  <button class="sm danger" id="wipe">Start over</button>
+</div>
+</header>
+
+<div class="wrap">
+<nav class="les" id="nav" aria-label="Lessons"></nav>
+<main>
+
+<div class="cols">
+<section id="lesson" aria-live="polite"></section>
+
+<section class="ws" aria-label="SQL editor">
+  <div class="edw">
+    <div class="edbar">
+      <button class="run" id="run" disabled>Run</button>
+      <button class="sm" id="ex">Load example</button>
+      <button class="sm" id="clr">Clear</button>
+      <span class="sp"></span>
+      <button class="sm" id="rst" title="Put every table back to its starting data">Reset database</button>
+    </div>
+    <textarea id="ed" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="SQL editor"></textarea>
+  </div>
+  <div class="hint" style="margin:6px 2px 0">Ctrl + Enter (or Cmd + Enter) also runs. You can run several statements at once, separated by semicolons.</div>
+  <div id="status">Loading the SQL engine…</div>
+  <div id="out"></div>
+</section>
+</div>
+
+<section id="db" aria-label="Database explorer">
+  <h2>Your database right now</h2>
+  <p>Every table that exists, with its columns and keys. Tables your last command changed get a yellow border and open by themselves: green rows were added, yellow rows changed, red rows were deleted.</p>
+  <div class="rels" id="rels"></div>
+  <div class="cards" id="cards"></div>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <p>SQL practice lab · free and open source · made by Balina Teja Lakshman · <a id="repo" href="#" hidden>View source on GitHub</a></p>
+  <p>Everything runs in your browser using <a href="https://sql.js.org">sql.js</a> (SQLite). Nothing you type is sent anywhere.</p>
+</footer>
+
+<div class="modal" id="modal" hidden><div class="mbox"><p id="mtext"></p><div class="mbtn"><button class="sm" id="mno">Cancel</button><button class="run" id="myes">Yes</button></div></div></div>
+
+<script src="js/lessons.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
