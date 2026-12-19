@@ -1,7 +1,7 @@
 /* SQL practice lab — app logic. Lesson content lives in js/lessons.js. */
 {
 /* Set this to your repository address to show a "View source on GitHub" link in the footer. */
-const REPO_URL = '';
+const REPO_URL = 'https://github.com/BTL5010TEJA/sql-practice-lab_game';
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

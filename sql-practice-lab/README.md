@@ -2,7 +2,7 @@
 
 A free, interactive way to learn SQL from zero. Read a short lesson, type a query, press **Run**, and see exactly what it did to the tables.
 
-**Try it live:** `https://YOUR-USERNAME.github.io/sql-practice-lab/` *(replace this once GitHub Pages is on, see below)*
+**Try it live:** [btl5010teja.github.io/sql-practice-lab_game](https://btl5010teja.github.io/sql-practice-lab_game/)
 
 ## What's inside
 
@@ -24,22 +24,9 @@ A free, interactive way to learn SQL from zero. Read a short lesson, type a quer
   - **Download database** gives you a real `.sqlite` file of your tables.
 - **Privacy:** it runs entirely in the browser using [sql.js](https://sql.js.org) (SQLite compiled to WebAssembly). There's no server and no sign-up, and nothing a student types leaves their computer.
 
-## Host it on GitHub Pages (free)
+## Hosting and deployment
 
-1. Create a new **public** repository on GitHub named `sql-practice-lab`.
-2. Upload every file and folder from this project, keeping the folder structure the same (`css/`, `js/`, `lib/`, `tests/`, `.github/` and so on). On github.com you can drag the whole folder into "Add file → Upload files". Or use Git:
-   ```bash
-   cd sql-practice-lab
-   git init
-   git add .
-   git commit -m "SQL practice lab"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/sql-practice-lab.git
-   git push -u origin main
-   ```
-3. In the repository, go to **Settings → Pages**. Under "Build and deployment", choose **Deploy from a branch**, pick **main** and **/ (root)**, then press **Save**.
-4. After a minute or two, your site is live at `https://YOUR-USERNAME.github.io/sql-practice-lab/`. Share that link with students.
-5. Optional: open `js/app.js`, set `REPO_URL` to your repository address, and push. A "View source on GitHub" link will then appear in the footer.
+This repository deploys the app to GitHub Pages using the workflow in `.github/workflows/deploy-pages.yml`. Each push to `main` publishes the `sql-practice-lab/` directory; pull requests run the lesson checks. The public app is at [https://btl5010teja.github.io/sql-practice-lab_game/](https://btl5010teja.github.io/sql-practice-lab_game/).
 
 ## Run it on your own computer
 
